@@ -19,9 +19,14 @@
 [submodule "pectra/lib/forge-std"]
 	path = pectra/lib/forge-std
 	url = https://github.com/foundry-rs/forge-std
-[submodule "pectra/lib/eigenlayer-contracts/eigenlayer-contracts@1.6.0"]
-	path = pectra/lib/eigenlayer-contracts/eigenlayer-contracts@1.6.0
-	url = https://github.com/Layr-Labs/eigenlayer-contracts.git
 [submodule "pectra/lib/GNSPS/solidity-bytes-utils@0.8.0"]
 	path = pectra/lib/GNSPS/solidity-bytes-utils@0.8.0
 	url = https://github.com/GNSPS/solidity-bytes-utils
+[submodule "pectra/lib/eigenlayer-contracts/eigenlayer-contracts@v1.14.0-disable-burn"]
+	path = pectra/lib/eigenlayer-contracts/eigenlayer-contracts@v1.14.0-disable-burn
+	url = https://github.com/Layr-Labs/eigenlayer-contracts.git
+	branch = feat/v1.14.0-disable-burn
+[submodule "src/lib/eigenlayer-contracts/eigenlayer-contracts@v1.14.0-disable-burn"]
+	path = src/lib/eigenlayer-contracts/eigenlayer-contracts@v1.14.0-disable-burn
+	url = https://github.com/Layr-Labs/eigenlayer-contracts.git
+	branch = feat/v1.14.0-disable-burn

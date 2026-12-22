@@ -8,7 +8,6 @@ import {
 } from "@openzeppelin/contracts/proxy/transparent/TransparentUpgradeableProxy.sol";
 import {Staking} from "../contracts/staking_pectra.sol";
 import {PodOwner, Restaking} from "../contracts/restaking_pectra.sol";
-import {EigenPod} from "@eigenlayer/contracts/pods/EigenPod.sol";
 import {IEigenPodTypes} from "@eigenlayer/contracts/interfaces/IEigenPod.sol";
 import {ProxyAdmin} from "@openzeppelin/contracts/proxy/transparent/ProxyAdmin.sol";
 import {RockXETH} from "../contracts/mocks/rockx_eth.sol";

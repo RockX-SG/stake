@@ -9,8 +9,7 @@ import {
 } from "@openzeppelin/contracts/proxy/transparent/TransparentUpgradeableProxy.sol";
 import {Staking} from "../contracts/staking_pectra.sol";
 import {PodOwner, Restaking} from "../contracts/restaking_pectra.sol";
-import {EigenPod} from "@eigenlayer/contracts/pods/EigenPod.sol";
-import {IEigenPodTypes} from "@eigenlayer/contracts/interfaces/IEigenPod.sol";
+import {IEigenPod, IEigenPodTypes} from "@eigenlayer/contracts/interfaces/IEigenPod.sol";
 import {ProxyAdmin} from "@openzeppelin/contracts/proxy/transparent/ProxyAdmin.sol";
 
 contract StakingPectraDeploy is Script {
@@ -99,8 +98,8 @@ contract StakingPectraDeploy is Script {
         // owner.executeWithValue(0x53ceb47061DAa07C54f02f64C72E7F8843acB70a, data, 1);
         IEigenPodTypes.WithdrawalRequest[] memory wr = new IEigenPodTypes.WithdrawalRequest[](1);
         wr[0] = IEigenPodTypes.WithdrawalRequest({pubkey: key, amountGwei: 3200000000});
-        EigenPod(payable(pod)).requestWithdrawal{value: 1000}(wr);
-        // EigenPod(payable(pod)).requestWithdrawal(wr);
+        IEigenPod(pod).requestWithdrawal{value: 1000}(wr);
+        // IEigenPod(pod).requestWithdrawal(wr);
         vm.stopBroadcast();
     }
 
