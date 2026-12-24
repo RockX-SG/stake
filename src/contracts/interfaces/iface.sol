@@ -54,6 +54,8 @@ interface IRestaking {
     function eigenPod() external view returns (address);
     function getPod(uint256 i) external view returns (address);
     function getTotalPods() external view returns (uint256);
+    function disablePod(uint256 podId) external;
+    function withdrawDisabledPodETH(uint256 podId) external;
 }
 
 interface IPodOwner {
